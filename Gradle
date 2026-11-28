@@ -1,0 +1,20 @@
+[versions]
+agp = "9.5.0"
+compileSdk = "36"
+minSdk = "29"
+targetSdk = "36"
+ndk = "28.2.13676358"
+cmake = "3.31.5"
+coreKtx = "1.16.0"
+appcompat = "1.7.1"
+documentfile = "1.1.0"
+gamesController = "2.0.2"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+androidx-documentfile = { group = "androidx.documentfile", name = "documentfile", version.ref = "documentfile" }
+androidx-games-controller = { group = "androidx.games", name = "games-controller", version.ref = "gamesController" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
